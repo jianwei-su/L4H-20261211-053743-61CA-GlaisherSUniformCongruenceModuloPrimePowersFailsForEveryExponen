@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-053743-61CA-GlaisherSUniformCongruenceModuloPrimePowersFailsForEveryExponen",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "For every $e\\ge4$, $[\\binom{10}{5}]_{5^e}=252\\ne2$, where $[x]_m$ is the least nonnegative remainder. Consequently the statement 'for all primes $p\\ge5$ and all $n\\ge1$, $\\binom{np}{p}\\equiv n\\pmod{p^e}$' is false for every $e\\ge4$.",
+          "title": "Glaisher's uniform congruence modulo prime powers fails for every exponent at least four",
+          "value": "It shows that the uniform congruence of Glaisher's lemma cannot be extended to higher prime powers, so the exact-count method does not directly extend; this addresses the remark on higher powers in A222759's second comment.\n\nThe witness is the integer 2 together with the prime 5: the binomial coefficient choosing 5 out of 10 equals 252, which is less than 625, the fourth power of 5, so its remainder modulo every power of 5 with exponent at least four is 252, which is not congruent to 2. This is a direct computation."
+        },
+        "zh": {
+          "statement": "对每个 $e\\ge4$,$[\\binom{10}{5}]_{5^e}=252\\ne2$,其中 $[x]_m$ 为最小非负余数。因此“对所有素数 $p\\ge5$ 与所有 $n\\ge1$,$\\binom{np}{p}\\equiv n\\pmod{p^e}$”这一陈述对每个 $e\\ge4$ 都是假的。",
+          "title": "模素数幂的 Glaisher 一致同余对每个至少为四的指数均不成立",
+          "value": "它表明 Glaisher 引理中的一致同余不能推广到更高的素数幂,所以精确计数方法不能直接推广;这回应了 A222759 第二条评论中关于更高次幂的说明。\n\n反例为整数 2 与素数 5:从 10 个中取 5 个的二项式系数等于 252,小于 5 的四次幂 625,故它模指数至少为四的每个 5 的幂的余数都是 252,与 2 不同余。这是直接计算。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Haobo Ma",
+          "Wenlin Zhang"
+        ],
+        "locator": "Manuscript lines 230–234",
+        "path": "README.md",
+        "prior_credit": "Ma and Zhang (this paper), responding to T. D. Noe's second comment (14 March 2013) on A222759.",
+        "revision": "32276ad839c68e141837523022cd0ec16f03adf9",
+        "sha256": "e486213fb6a6c138a89917b0609dead209d20b13d78e12a8f9df1b3a8b867504"
+      },
+      "state": "preparing",
+      "target_digest": "9fe2c31dc3898af12505c0263f90069009f04038d0a6632c3e082a9bf6e813d9"
+    }
+  }
 }
