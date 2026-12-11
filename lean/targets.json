@@ -24,6 +24,30 @@
           "value": "它表明 Glaisher 引理中的一致同余不能推广到更高的素数幂,所以精确计数方法不能直接推广;这回应了 A222759 第二条评论中关于更高次幂的说明。\n\n反例为整数 2 与素数 5:从 10 个中取 5 个的二项式系数等于 252,小于 5 的四次幂 625,故它模指数至少为四的每个 5 的幂的余数都是 252,与 2 不同余。这是直接计算。"
         }
       },
+      "review": {
+        "boundary_cases": "$e=4$ included ($252<625$); $e\\le3$ excluded (where the congruence holds by Glaisher).",
+        "correspondence": {
+          "conclusion": "$[\\binom{10}{5}]_{5^e}=252$ and the uniform congruence $\\forall p\\ge5\\ \\forall n\\ge1,\\ \\binom{np}{p}\\equiv n\\pmod{p^e}$ is false.",
+          "correspondence": "The 'Higher powers' paragraph proves that, for every e≥4, the uniform congruence over all primes p≥5 and n≥1 fails, using the witness [252]_{5^e}=252≠2. The Lean statement asserts both `Nat.choose 10 5 % 5 ^ e = 252` and the negation of the universally quantified ModEq statement for each e≥4, which is exactly this. It is correctly labelled other_result with no claims entry, since it is a proved remark that is not in claims.json.",
+          "definitions": "None beyond binomial coefficients, remainders and congruences (standard Mathlib).",
+          "hypotheses": "$e\\ge4$.",
+          "reviewer": "site-review-feHt81PVXqpPJpCNowZ-CQjmTbF15p4Ty5YeiRDHIyQ",
+          "scope": "Original curated target direct-0520cab2104268d2cfc01524 / written-result only. Source classification and authors retained. No formal proof or new authorship is asserted.",
+          "source_statement": "For every $e\\ge4$, $[\\binom{10}{5}]_{5^e}=252\\ne2$, where $[x]_m$ is the least nonnegative remainder. Consequently the statement 'for all primes $p\\ge5$ and all $n\\ge1$, $\\binom{np}{p}\\equiv n\\pmod{p^e}$' is false for every $e\\ge4$."
+        },
+        "dependencies": "Direct computation $\\binom{10}{5}=252<5^4$.",
+        "domains": "$e$ natural number; $p$ prime; $n$ positive integer.",
+        "evidence": {
+          "audit_sha256": "555b0defdac9b7faca087cbec15d6d4ede44341cc76d9528a361e21bae2bd9c3",
+          "owner_pull_request": 1,
+          "proposal_sha256": "dcbe41400ba83c58f57e241f150944a22531d3d7eb7503c27325ef1f605bf358"
+        },
+        "nonvacuity": "The explicit witness $(n,p)=(2,5)$ from the source.",
+        "preparer": "site-publication-32276ad839c68e141837523022cd0ec16f03adf9",
+        "reviewer": "site-review-feHt81PVXqpPJpCNowZ-CQjmTbF15p4Ty5YeiRDHIyQ",
+        "source_sha256": "e486213fb6a6c138a89917b0609dead209d20b13d78e12a8f9df1b3a8b867504",
+        "target_digest": "9fe2c31dc3898af12505c0263f90069009f04038d0a6632c3e082a9bf6e813d9"
+      },
       "source": {
         "authors": [
           "Haobo Ma",
@@ -35,7 +59,7 @@
         "revision": "32276ad839c68e141837523022cd0ec16f03adf9",
         "sha256": "e486213fb6a6c138a89917b0609dead209d20b13d78e12a8f9df1b3a8b867504"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "9fe2c31dc3898af12505c0263f90069009f04038d0a6632c3e082a9bf6e813d9"
     }
   }
