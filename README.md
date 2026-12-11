@@ -1,3 +1,19 @@
+# Glaisher's uniform congruence modulo prime powers fails for every exponent at least four
+
+## Original statement
+
+For every $e\ge4$, $[\binom{10}{5}]_{5^e}=252\ne2$, where $[x]_m$ is the least nonnegative remainder. Consequently the statement 'for all primes $p\ge5$ and all $n\ge1$, $\binom{np}{p}\equiv n\pmod{p^e}$' is false for every $e\ge4$.
+
+## Source or original work
+
+The cited manuscript, version 2.
+
+## Definitions and assumptions
+
+$e\ge4$.
+
+[Portal preparation and Lean input](lean/preparation/portal-publication/README.md)
+
 # Lean4Human Proof Workspace
 
 **English** · [简体中文](#简体中文)
